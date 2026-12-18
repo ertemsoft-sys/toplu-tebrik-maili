@@ -5,10 +5,10 @@ Yılbaşı, bayram ve özel günlerde müşterilerinize, iş ortaklarınıza ve 
 **her birine kendi adıyla hitap eden** kişisel tebrik mailleri gönderin.
 
 <p align="center">
-  <a href="https://github.com/ertemsoft-sys/toplu-tebrik-maili/releases/download/v1.0.0/TopluTebrikMaili_Setup_1.0.0.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Hemen%20%C4%B0ndir-Kurulum%201.0.0%20(Windows)-2ea44f?style=for-the-badge" alt="Hemen İndir - Kurulum 1.0.0 (Windows)"></a>
+  <a href="https://github.com/ertemsoft-sys/toplu-tebrik-maili/releases/download/v1.0.1/TopluTebrikMaili_Setup_1.0.1.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Hemen%20%C4%B0ndir-Kurulum%201.0.1%20(Windows)-2ea44f?style=for-the-badge" alt="Hemen İndir - Kurulum 1.0.1 (Windows)"></a>
 </p>
 
-<p align="center"><b><a href="https://github.com/ertemsoft-sys/toplu-tebrik-maili/releases/download/v1.0.0/TopluTebrikMaili_Setup_1.0.0.exe">TopluTebrikMaili_Setup_1.0.0.exe</a></b> · Windows 10 / 11 (64 bit) · Ücretsiz</p>
+<p align="center"><b><a href="https://github.com/ertemsoft-sys/toplu-tebrik-maili/releases/download/v1.0.1/TopluTebrikMaili_Setup_1.0.1.exe">TopluTebrikMaili_Setup_1.0.1.exe</a></b> · Windows 10 / 11 (64 bit) · Ücretsiz</p>
 
 > Kaynak kod paylaşılmamaktadır; bu depo yalnızca tanıtım ve indirme sayfasıdır.
 > Releases sayfasında görünen **"Source code (zip / tar.gz)"** dosyaları GitHub'ın otomatik eklediği arşivlerdir
@@ -21,7 +21,7 @@ Yılbaşı, bayram ve özel günlerde müşterilerinize, iş ortaklarınıza ve 
 - **Kendi mail hesabınızla gönderim:** Office 365, Gmail, Yandex veya herhangi bir SMTP sunucusu (hazır şablonlar ve "Bağlantıyı Test Et").
 - **Excel / CSV'den alıcı yükleme:** Sütunlar başlık adından tanınır; geçersiz ve tekrar eden adresler otomatik atlanır. Örnek Excel şablonu program içinden oluşturulabilir.
 - **Kişiselleştirme:** `{Hitap}` `{Ad}` `{Soyad}` `{AdSoyad}` `{Ünvan}` `{Şirket}` alanları her alıcıya kendi bilgisiyle gider.
-- **HTML modu ve resim:** Tebrik kartı gibi görselleri metnin içine ekleyin, dosya eki gönderin, hesap imzası ve logosu ekleyin.
+- **HTML modu ve resim:** Tebrik kartı gibi görselleri metnin içine ekleyin, dosya eki gönderin, hesap imzası (düz metin veya HTML) ve logosu ekleyin.
 - **Güvenli gönderim:** İki mail arasında bekleme süresi, duraklat / devam et / durdur, bağlantı koparsa otomatik yeniden bağlanma.
 - **Gönderim raporları:** Kime ne zaman gönderildiği, başarısız olanlar ve hata nedenleri.
 - **Verileriniz sizde:** Alıcı listeleri ve hesap bilgileri yalnızca kendi bilgisayarınızda saklanır, şifreler Windows tarafından şifrelenir. Geliştiriciye hiçbir veri gönderilmez.
@@ -34,7 +34,7 @@ Yılbaşı, bayram ve özel günlerde müşterilerinize, iş ortaklarınıza ve 
 
 ## Kurulum
 
-1. **[TopluTebrikMaili_Setup_1.0.0.exe](https://github.com/ertemsoft-sys/toplu-tebrik-maili/releases/download/v1.0.0/TopluTebrikMaili_Setup_1.0.0.exe)** dosyasını indirin (ya da [Releases](../../releases) sayfasından).
+1. **[TopluTebrikMaili_Setup_1.0.1.exe](https://github.com/ertemsoft-sys/toplu-tebrik-maili/releases/download/v1.0.1/TopluTebrikMaili_Setup_1.0.1.exe)** dosyasını indirin (ya da [Releases](../../releases) sayfasından).
 2. Dosyayı çalıştırın ve kurulum sihirbazını izleyin (isterseniz masaüstü kısayolu oluşturulur).
 3. Program ilk açılışta **Kullanım Koşulları**'nı gösterir; kabul ettikten sonra kullanmaya başlayabilirsiniz.
 
