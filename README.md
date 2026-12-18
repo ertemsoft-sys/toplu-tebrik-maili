@@ -6,7 +6,7 @@ Yılbaşı, bayram ve özel günlerde müşterilerinize, iş ortaklarınıza ve 
 
 > Bu depo yalnızca kurulum dosyasını içerir; kaynak kod paylaşılmamaktadır.
 
-![Diğer Yazılımlarımız](images/diger-yazilimlarimiz.png)
+![Toplu Tebrik Maili - Mail Programı](images/mail-programi.png)
 
 ## Özellikler
 
@@ -75,16 +75,7 @@ Tüm hakları saklıdır © 2026 ErtemSoft.
 
 ## Diğer Yazılımlarımız
 
-| Ürün | Tür | Bağlantı |
-|---|---|---|
-| ERA QMS | Kalite ve süreç yönetim sistemi | [ertemsoft.net/eraqms](https://www.ertemsoft.net/eraqms.html) |
-| ERA HelpDesk | Talep ve destek yönetimi | [ertemsoft.net/erahelpdesk](https://www.ertemsoft.net/erahelpdesk.html) |
-| ERA Portal | Kurumsal iletişim platformu (intranet) | [ertemsoft.net](https://www.ertemsoft.net) |
-| Dijital Dönüşüm | Süreç analizi, otomasyon, entegrasyon | [ertemsoft.net](https://www.ertemsoft.net) |
-| Finans Takip | Döviz, altın, borsa ve kripto takibi (Android) | [Google Play](https://play.google.com/store/apps/details?id=net.ertemsoft.finanstakip) |
-| Ajanda Planner | Görevler, notlar ve günlük (Android) | [Google Play](https://play.google.com/store/apps/details?id=net.ertemsoft.ajandamobil) |
-| Wild River (Nehir Macerası) | Rafting macerası oyunu (Android) | [Google Play](https://play.google.com/store/apps/details?id=net.ertemsoft.wildriver) |
-| Sayı Macerası | 6-13 yaş için matematik oyunları ve yapbozlar (Android) | [Google Play](https://play.google.com/store/apps/details?id=net.ertemsoft.sayimacerasi) |
+ERA QMS, ERA HelpDesk, ERA Portal ve diğer yazılımlarımız için: [www.ertemsoft.net](https://www.ertemsoft.net)
 
 ## İletişim
 
